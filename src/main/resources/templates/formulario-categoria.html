@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário de Categoria</title>
+</head>
+<body>
+<h1>Cadastro de Categoria</h1>
+<form method="POST" th:action="@{/categoria/salvar}" th:object="${categoria}">
+    <input type="hidden" th:field="*{id}">
+    <label>Nome:</label><br>
+    <input type="text" name="nome" th:field="*{nome}"><br><br>
+    
+    <input type="reset" value="Limpar">
+    <input type="submit" value="Cadastrar">
+</form>
+<br>
+<a href="/categoria/listar">Voltar para a Lista</a>
+</body>
+</html>
